@@ -218,8 +218,10 @@ section{scroll-margin-top:72px}
 .reveal.visible{opacity:1;transform:translateY(0)}
 
 @media(max-width:900px){.milestone-grid{grid-template-columns:1fr}.kpi-grid{grid-template-columns:repeat(2,1fr)}.achievements-grid{grid-template-columns:1fr}.diff-grid{grid-template-columns:1fr}.nav-brand{display:none}.vision-impact-grid{grid-template-columns:1fr}}
-@media(max-width:600px){.header{flex-direction:column;gap:16px}.header-right{align-items:flex-start}.dashboard{padding-left:16px;padding-right:16px}.statement{padding:24px 20px;font-size:15px}.tab-btn,.nav-link{padding:8px 10px;font-size:9px}.edit-controls{margin-left:8px}.edit-btn{padding:6px 10px;font-size:9px}.edit-hint{flex-direction:column;gap:10px;font-size:10px}.tab-nav{border-right:none;padding-right:0;margin-right:4px}}
+@media(max-width:600px){.header{flex-direction:column;gap:16px}.header-right{align-items:flex-start}.dashboard{padding-left:16px;padding-right:16px}.statement{padding:24px 20px;font-size:15px}.tab-btn,.nav-link{padding:8px 10px;font-size:9px}.edit-controls{margin-left:8px}.edit-btn{padding:6px 10px;font-size:9px}.edit-hint{flex-direction:column;gap:10px;font-size:10px}.tab-nav{border-right:none;padding-right:0;margin-right:4px}.nav{padding:0 8px;gap:2px;overflow-x:auto;-webkit-overflow-scrolling:touch;scrollbar-width:none}.nav::-webkit-scrollbar{display:none}.tab-btn.lab-btn{font-size:9px;letter-spacing:1px;padding:7px 10px}.tab-btn{font-size:9px;letter-spacing:1px;padding:7px 8px}}
 @media(max-width:400px){.kpi-grid{grid-template-columns:1fr}}
+.lab-btn-short{display:none}
+@media(max-width:600px){.lab-btn-full{display:none}.lab-btn-short{display:inline}}
 
 .vision-tabs{display:flex;gap:4px;margin-bottom:24px}
 .vision-tab-btn{font-family:'Space Mono',monospace;font-size:11px;letter-spacing:1.2px;text-transform:uppercase;color:var(--text-muted);background:var(--bg-card);border:1px solid var(--border);padding:10px 24px;border-radius:10px;cursor:pointer;transition:all .25s;white-space:nowrap;flex:1;text-align:center}
@@ -233,7 +235,7 @@ section{scroll-margin-top:72px}
 </head><body class="">
 
 <nav class="nav scrolled" id="nav">
-  <button class="tab-btn lab-btn" onclick="switchTab('lab')" style="margin-right:auto;font-size:13px;font-weight:700;letter-spacing:2px">AI LAB <span style="opacity:.5">|</span> My Creations</button>
+  <button class="tab-btn lab-btn" onclick="switchTab('lab')" style="margin-right:auto;font-weight:700;letter-spacing:2px"><span class="lab-btn-full">⚗ AI LAB — My Creations</span><span class="lab-btn-short">⚗ AI LAB</span></button>
   <div class="tab-nav">
     <button class="tab-btn active" onclick="switchTab('overview')">Overview</button>
     <button class="tab-btn" onclick="switchTab('experience')">Experience</button>
