@@ -254,7 +254,7 @@ section{scroll-margin-top:72px}
 <nav class="nav scrolled" id="nav">
   <!-- Burger menu (mobile ≤600px) -->
   <div class="burger-nav">
-    <button class="burger-btn" id="burgerBtn" onclick="toggleBurger(event)" aria-label="Menu">
+    <button class="burger-btn" id="burgerBtn" aria-label="Menu">
       <span></span><span></span><span></span>
     </button>
     <span class="burger-title">Boost your NRR</span>
@@ -696,20 +696,23 @@ function switchTab(tab){
     document.querySelectorAll('.kpi-compare-bar').forEach(function(b){b.style.height=b.dataset.height+'%'});
   }
 }
-function toggleBurger(e){
-  if(e){e.stopPropagation();}
-  var d=document.getElementById('burgerDropdown');
-  d.classList.toggle('open');
-}
 function closeBurger(){
-  document.getElementById('burgerDropdown').classList.remove('open');
+  var dd=document.getElementById('burgerDropdown');
+  if(dd) dd.classList.remove('open');
 }
-// Close burger on outside click
-document.addEventListener('click',function(e){
+// Burger toggle — addEventListener pour compatibilité mobile (touch)
+(function(){
   var btn=document.getElementById('burgerBtn');
   var dd=document.getElementById('burgerDropdown');
-  if(dd && btn && !btn.contains(e.target) && !dd.contains(e.target)){dd.classList.remove('open');}
-});
+  if(!btn||!dd) return;
+  btn.addEventListener('click',function(e){
+    e.stopPropagation();
+    dd.classList.toggle('open');
+  });
+  document.addEventListener('click',function(e){
+    if(!btn.contains(e.target)&&!dd.contains(e.target)){dd.classList.remove('open');}
+  });
+})();
 
 // NAV SCROLL SPY
 var sections=document.querySelectorAll('#tab-overview section[id]');
