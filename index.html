@@ -104,7 +104,7 @@ section{scroll-margin-top:72px}
 .statement{background:rgba(200,30,120,.05);border:1px solid var(--border-accent);border-radius:16px;padding:32px 36px;margin-bottom:56px;font-size:17px;color:var(--text-secondary);line-height:1.8;text-align:left;animation:fadeIn .8s ease-out .15s both}
 .statement strong{color:var(--text-primary);font-weight:600}
 
-.section-title{font-family:'Space Mono',monospace;font-size:11px;letter-spacing:3px;text-transform:uppercase;color:var(--text-muted);margin-bottom:24px;display:flex;align-items:center;gap:12px}
+.section-title{font-family:'Space Mono',monospace;font-size:16px;font-weight:700;letter-spacing:3px;text-transform:uppercase;color:var(--text-secondary);margin-bottom:28px;display:flex;align-items:center;gap:12px}
 .section-title::after{content:'';flex:1;height:1px;background:var(--border)}
 
 .kpi-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-bottom:56px}
@@ -307,7 +307,11 @@ section{scroll-margin-top:72px}
 .statement .welcome{color:var(--text-primary);font-weight:500}
 .metrics-context{font-size:13px;color:var(--text-muted);margin:-10px 0 22px}
 .tools-group-label{font-family:'Space Mono',monospace;font-size:11px;letter-spacing:1.5px;text-transform:uppercase;color:var(--text-muted);margin:0 0 10px}
-.tools-group-label.ai{color:var(--accent);margin-top:22px}
+.tools-group-label.ai{margin-top:22px}
+.badge{display:inline-block;margin-bottom:22px}
+.tool-chip.ai{background:var(--bg-card);border-color:var(--border);color:var(--text-secondary);font-weight:400}
+.tool-chip:hover{border-color:rgba(148,163,184,.3);color:var(--text-primary);background:rgba(148,163,184,.06)}
+@media(max-width:600px){.section-title{font-size:14px;letter-spacing:2px}}
 .tools-row{margin-bottom:0}
 .timeline-h{position:relative;padding:8px 0 0;margin-bottom:24px}
 .timeline-h::before{content:'';position:absolute;left:176px;top:16px;bottom:30px;width:2px;background:linear-gradient(180deg,var(--accent),var(--border-accent))}
@@ -378,7 +382,7 @@ section{scroll-margin-top:72px}
       <h1 class="editable">Jonathan Cerf</h1>
       <h2 class="editable">Customer Success Leader - CS as a Revenue Engine</h2>
       <div class="proof-line"><strong>&euro;6.2M ARR</strong> managed &middot; <strong>130% Net Revenue Retention</strong> (NRR) &middot; team of 6 CSMs</div>
-      <div class="builder-line">CS leader who also builds: <strong>3 CS tools shipped live</strong> with AI-assisted coding. <a href="#" onclick="switchTab('lab');return false">See what I built &rarr;</a></div>
+      <div class="builder-line">CS leader who also builds: <strong>3 CS tools shipped live</strong> with AI-assisted coding. <a href="#" onclick="switchTab('lab');return false">See what I built</a></div>
       <div class="header-meta">
         <span class="mail-wrap"><a href="mailto:cerf.jonathan@gmail.com" aria-label="Email Jonathan" style="color:var(--accent)"><svg viewBox="0 0 24 24"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg><span>cerf.jonathan@gmail.com</span></a><button type="button" class="copy-btn" id="copyMail" aria-label="Copy email address" title="Copy email"><svg viewBox="0 0 24 24"><rect x="9" y="9" width="13" height="13" rx="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg><span class="copy-label">Copy</span></button></span>
         <a href="https://www.linkedin.com/in/jonathan-cerf-csm/" target="_blank" style="color:var(--accent)"><svg viewBox="0 0 24 24"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path><rect x="2" y="9" width="4" height="12"></rect><circle cx="4" cy="4" r="2"></circle></svg><span class="editable">LinkedIn</span></a>
