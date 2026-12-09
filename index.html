@@ -249,10 +249,6 @@ section{scroll-margin-top:72px}
 .milestone-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-bottom:40px}
 
 /* ===== MOCKUP OVERRIDES ===== */
-.cv-btn{display:inline-flex;align-items:center;gap:7px;flex-shrink:0;background:var(--accent);color:#fff;text-decoration:none;font-family:'Space Mono',monospace;font-size:11px;letter-spacing:1.2px;text-transform:uppercase;font-weight:700;padding:9px 16px;border-radius:8px;margin-left:8px;cursor:pointer;transition:filter .2s}
-.cv-btn:hover{filter:brightness(1.12)}
-.cv-btn svg{width:14px;height:14px;fill:none;stroke:currentColor;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
-@media(max-width:600px){.cv-btn{order:2;margin-left:0;padding:8px 12px;font-size:10px}}
 
 .burger-nav,.burger-dropdown{display:none!important}
 .tab-nav{display:flex!important;margin-left:0!important;border-right:none!important;margin-right:auto;padding-right:0!important}
@@ -356,7 +352,6 @@ section{scroll-margin-top:72px}
     <button class="tab-btn" onclick="switchTab('vision')">CS Vision</button>
     <button class="tab-btn lab-btn" onclick="switchTab('lab')" style="font-weight:600"><span class="lab-btn-full"><svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;margin-right:5px;margin-top:-2px"><path d="M4 4l7.07 17 2.51-7.39L21 11.07z"/></svg>Built by a CSM</span><span class="lab-btn-short"><svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;margin-right:5px;margin-top:-2px"><path d="M4 4l7.07 17 2.51-7.39L21 11.07z"/></svg>Built by a CSM</span></button>
   </div>
-  <a class="cv-btn" href="Jonathan_Cerf_Resume_2026_december.pdf" download="Jonathan_Cerf_Resume_2026_december.pdf"><svg viewBox="0 0 24 24"><path d="M12 3v12m0 0l-4-4m4 4l4-4M4 21h16"/></svg><span>Download CV</span></a>
   <div class="nav-links" id="sectionNav" style="display: none;">
     <a href="#metrics" class="nav-link" data-section="metrics">Metrics</a>
     <a href="#achievements" class="nav-link" data-section="achievements">Achievements</a>
