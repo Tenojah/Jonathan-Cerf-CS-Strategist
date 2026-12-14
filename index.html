@@ -185,16 +185,6 @@ section{scroll-margin-top:72px}
 .exp-item:last-child{padding-bottom:0}
 .exp-item::before{content:'';position:absolute;left:-6px;top:4px;width:10px;height:10px;border-radius:50%;background:var(--accent);border:2px solid var(--bg-primary)}
 .exp-role{font-size:18px;font-weight:600;color:var(--text-primary);margin-bottom:2px}
-.scope{display:inline-block;font-family:'Space Mono',monospace;font-size:9px;font-weight:700;letter-spacing:1.2px;text-transform:uppercase;padding:2px 7px;border-radius:6px;border:1px solid var(--border);color:var(--text-muted);white-space:nowrap;vertical-align:middle}
-.scope.team{color:var(--accent);border-color:var(--border-accent);background:var(--accent-dim)}
-.kpi-label .scope{display:block;width:fit-content;margin:0 0 8px}
-.exp-role .scope{margin-left:10px;font-size:10px}
-.scope-legend{font-size:12px;color:var(--text-muted);margin:-4px 0 20px;display:flex;flex-wrap:wrap;gap:6px 18px;align-items:center}
-.scope-legend .scope{margin-right:6px}
-.exp-group{margin:0 0 22px 8px;padding-top:6px}
-.exp-group-name{font-size:24px;font-weight:700;color:var(--accent);line-height:1.2}
-.exp-group-desc{font-size:14px;line-height:1.5;color:var(--text-muted);margin-top:8px;max-width:760px}
-.exp-group-meta{font-family:'Space Mono',monospace;font-size:11px;color:var(--text-muted);letter-spacing:.4px;margin-top:6px;text-transform:uppercase}
 .exp-company{font-size:18px;font-weight:600;color:var(--accent);margin-bottom:4px}
 .exp-context{font-family:'Space Mono',monospace;font-size:11px;color:var(--text-muted);margin-bottom:12px;letter-spacing:.3px}
 .exp-results{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:12px}
@@ -386,6 +376,7 @@ section{scroll-margin-top:72px}
       <span class="badge editable">10 yrs SaaS B2B</span>
       <h1 class="editable">Jonathan Cerf</h1>
       <h2 class="editable">Customer Success Leader - CS as a Revenue Engine</h2>
+      <div class="proof-line"><strong>&euro;6.2M ARR</strong> managed &middot; <strong>90% ARR Renewal Rate</strong> &middot; team of 6 CSMs</div>
       <div class="builder-line">CS leader who also builds: <strong>3 CS tools shipped live</strong> with AI-assisted coding. <a href="#" onclick="switchTab('lab');return false">See what I built</a></div>
       <div class="header-meta">
         <span class="mail-wrap"><a href="mailto:cerf.jonathan@gmail.com" aria-label="Email Jonathan" style="color:var(--accent)"><svg viewBox="0 0 24 24"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg><span>cerf.jonathan@gmail.com</span></a><button type="button" class="copy-btn" id="copyMail" aria-label="Copy email address" title="Copy email"><svg viewBox="0 0 24 24"><rect x="9" y="9" width="13" height="13" rx="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg><span class="copy-label">Copy</span></button></span>
@@ -400,19 +391,20 @@ section{scroll-margin-top:72px}
   <!-- ============ TAB: OVERVIEW ============ -->
   <div class="tab-content active" id="tab-overview">
 
-    <div class="statement editable">I am Jonathan Cerf, a Customer Success Leader. My focus? Maximizing retention (GRR/NRR), slashing Time to Value, and turning customer success into a predictable revenue driver. Blending a data-and-AI-first mindset with strategic execution from my early marketing career, I help SaaS companies scale their CS teams and successfully navigate client migrations to GenAI. Welcome to my portfolio.</div>
+    <div class="statement editable"><p>I am Jonathan Cerf, a Customer Success Leader. My focus? Maximizing retention (<strong>Gross / Net Revenue Retention</strong>), slashing Time to Value, and turning customer success into a predictable revenue driver.</p><p>Blending a data-and-AI-first mindset with strategic execution from my early marketing career, I help SaaS companies scale their CS teams and successfully navigate client migrations to GenAI.</p><p class="welcome">Welcome to my portfolio.</p></div>
 
     <section id="metrics">
       <div class="section-title editable">Key Metrics - Proof of Impact</div>
+      <p class="metrics-context">Context: B2B SaaS &middot; &euro;6.2M ARR portfolio &middot; team of 6 CSMs &middot; 10 years in SaaS</p>
       <div class="kpi-grid" id="kpiGrid">
         <div class="kpi-card reveal visible" onclick="toggleKpi(this)" style="transition-delay: 0s;"><div class="kpi-top"><div class="kpi-label editable">ARR Managed</div><span class="kpi-expand-icon">+</span></div><div class="kpi-value">€<span class="counter" data-target="6.2" data-decimals="1">6.2</span>M</div><div class="kpi-bar-track"><div class="kpi-bar-fill" data-width="78" style="width: 78%;"></div></div><div class="kpi-delta editable">Team of 6 CSMs</div><div class="kpi-expand"><span>+</span> Details</div><div class="kpi-detail"><div class="kpi-detail-inner editable"><ul><li><strong>€6.2M ARR</strong> across 6 CSMs - translated company targets into individual renewal &amp; expansion plans</li><li><strong>€1.6M personal portfolio</strong> of key accounts managed directly</li><li><strong>OKRs &amp; performance reviews</strong> reported to executive committee</li></ul></div></div></div>
-        <div class="kpi-card reveal visible" onclick="toggleKpi(this)" style="transition-delay: 0s;"><div class="kpi-top"><div class="kpi-label editable">SaaS to Gen AI Pivot</div><span class="kpi-expand-icon">+</span></div><div class="kpi-value"><span class="counter" data-target="81" data-decimals="0">0</span>%</div><div class="kpi-bar-track"><div class="kpi-bar-fill" data-width="81" style="width: 81%;"></div></div><div class="kpi-delta editable">Transition acceptance rate</div><div class="kpi-expand"><span>+</span> Details</div><div class="kpi-detail"><div class="kpi-detail-inner editable"><ul><li><strong>Migrated key accounts from SaaS to GenAI</strong></li><li><strong>Designed onboarding workflows</strong> per use case</li><li><strong>Zero churn</strong> attributable to transition</li></ul></div></div></div>
-        <div class="kpi-card reveal visible" onclick="toggleKpi(this)" style="transition-delay: 0s;"><div class="kpi-top"><div class="kpi-label editable">ARR Renewal</div><span class="kpi-expand-icon">+</span></div><div class="kpi-value"><span class="counter" data-target="90" data-decimals="0">90</span>%</div><div class="kpi-bar-track"><div class="kpi-bar-fill cyan" data-width="90" style="width: 90%;"></div></div><div class="kpi-delta editable">Key accounts</div><div class="kpi-expand"><span>+</span> Details</div><div class="kpi-detail"><div class="kpi-detail-inner editable"><ul><li><strong>90% at team level</strong> at MyTraffic through trusted advisor relationships</li><li><strong>94% on 65 accounts</strong> as Senior CSM at MyTraffic</li><li><strong>91% on 109 accounts</strong> at Actiyon - proactive value delivery &amp; QBRs</li></ul></div></div></div>
+        <div class="kpi-card reveal visible" onclick="toggleKpi(this)" style="transition-delay: 0s;"><div class="kpi-top"><div class="kpi-label editable">SaaS to Gen AI Pivot</div><span class="kpi-expand-icon">+</span></div><div class="kpi-value">+<span class="counter" data-target="100" data-decimals="0">0</span></div><div class="kpi-bar-track"><div class="kpi-bar-fill" data-width="100" style="width: 100%;"></div></div><div class="kpi-delta editable">Clients migrated</div><div class="kpi-expand"><span>+</span> Details</div><div class="kpi-detail"><div class="kpi-detail-inner editable"><ul><li><strong>Migrated key accounts from SaaS to GenAI</strong></li><li><strong>Designed onboarding workflows</strong> per use case</li></ul></div></div></div>
+        <div class="kpi-card reveal visible" onclick="toggleKpi(this)" style="transition-delay: 0s;"><div class="kpi-top"><div class="kpi-label editable">ARR Renewal</div><span class="kpi-expand-icon">+</span></div><div class="kpi-value"><span class="counter" data-target="90" data-decimals="0">90</span>%</div><div class="kpi-bar-track"><div class="kpi-bar-fill cyan" data-width="90" style="width: 90%;"></div></div><div class="kpi-delta editable">Key accounts</div><div class="kpi-expand"><span>+</span> Details</div><div class="kpi-detail"><div class="kpi-detail-inner editable"><ul><li><strong>90% personal ARR renewal rate</strong> at MyTraffic as Team Lead (&euro;1.6M of key accounts)</li><li><strong>94% on 65 accounts</strong> as Senior CSM at MyTraffic</li><li><strong>91% on 109 accounts</strong> at Actiyon - proactive value delivery &amp; QBRs</li></ul></div></div></div>
         <div class="kpi-card reveal visible" onclick="toggleKpi(this)" style="transition-delay: 0s;"><div class="kpi-top"><div class="kpi-label editable">Churn Reduction</div><span class="kpi-expand-icon">+</span></div><div class="kpi-value">-<span class="counter" data-target="21" data-decimals="0">21</span>%</div><div class="kpi-bar-track"><div class="kpi-bar-fill warm" data-width="65" style="width: 65%;"></div></div><div class="kpi-delta editable">Proactive risk mgmt</div><div class="kpi-expand"><span>+</span> Details</div><div class="kpi-detail"><div class="kpi-detail-inner editable"><ul><li><strong>-21% churn at Actiyon</strong> across 109 accounts via health scoring &amp; usage data</li><li><strong>87% GRR at Data4 Group</strong> (target: 80%) - proactive risk management</li></ul></div></div></div>
         <div class="kpi-card reveal visible" onclick="toggleKpi(this)" style="transition-delay: 0s;"><div class="kpi-top"><div class="kpi-label editable">Time to Value</div><span class="kpi-expand-icon">+</span></div><div class="kpi-value">21w → 6w</div><div class="kpi-compare"><div class="kpi-compare-bar before" data-height="100" style="height: 100%;"></div><div class="kpi-compare-bar after" data-height="29" style="height: 29%;"></div></div><div class="kpi-compare-label"><span>Before</span><span>After</span></div><div class="kpi-expand"><span>+</span> Details</div><div class="kpi-detail"><div class="kpi-detail-inner editable"><ul><li><strong>21w to 6w at MyTraffic</strong> through dedicated analysis &amp; customer expertise</li><li><strong>50+ days to 10 days at Actiyon</strong> via standardized onboarding playbooks</li></ul></div></div></div>
         <div class="kpi-card reveal visible" onclick="toggleKpi(this)" style="transition-delay: 0s;"><div class="kpi-top"><div class="kpi-label editable">Upsell Growth</div><span class="kpi-expand-icon">+</span></div><div class="kpi-value">+<span class="counter" data-target="18" data-decimals="0">18</span>%</div><div class="kpi-bar-track"><div class="kpi-bar-fill" data-width="58" style="width: 58%;"></div></div><div class="kpi-delta editable">Expansion revenue</div><div class="kpi-expand"><span>+</span> Details</div><div class="kpi-detail"><div class="kpi-detail-inner editable"><ul><li><strong>+18% upsell &amp; cross-sell</strong> at Actiyon on 109 strategic accounts</li><li><strong>+12% upsell at MyTraffic</strong> identifying growth opportunities on key accounts</li><li><strong>€200K closed at Data4 Group</strong> through targeted expansion strategies</li></ul></div></div></div>
         <div class="kpi-card reveal visible" onclick="toggleKpi(this)" style="transition-delay: 0s;"><div class="kpi-top"><div class="kpi-label editable">CSAT</div><span class="kpi-expand-icon">+</span></div><div class="kpi-value"><span class="counter" data-target="84" data-decimals="0">84</span>%</div><div class="kpi-bar-track"><div class="kpi-bar-fill cyan" data-width="84" style="width: 84%;"></div></div><div class="kpi-delta editable">Data-driven strategy</div><div class="kpi-expand"><span>+</span> Details</div><div class="kpi-detail"><div class="kpi-detail-inner editable"><ul><li><strong>84% CSAT at MyTraffic</strong> - built as a leading indicator into CS workflows</li><li><strong>Voice of customer</strong> in product roadmap discussions, influencing feature priorities</li></ul></div></div></div>
-        <div class="kpi-card reveal visible" onclick="toggleKpi(this)" style="transition-delay: 0s;"><div class="kpi-top"><div class="kpi-label editable">Team Retention</div><span class="kpi-expand-icon">+</span></div><div class="kpi-value"><span class="accent"><span class="counter" data-target="100" data-decimals="0">100</span>%</span></div><div class="kpi-bar-track"><div class="kpi-bar-fill" data-width="100" style="width: 100%;"></div></div><div class="kpi-delta editable">Zero attrition</div><div class="kpi-expand"><span>+</span> Details</div><div class="kpi-detail"><div class="kpi-detail-inner editable"><ul><li><strong>1 team built from scratch</strong> at Actiyon - 6 CSMs (junior to senior)</li><li><strong>Zero attrition at Actiyon &amp; MyTraffic</strong> through mentoring, career paths &amp; progressive autonomy</li></ul></div></div></div>
+        <div class="kpi-card reveal visible" onclick="toggleKpi(this)" style="transition-delay: 0s;"><div class="kpi-top"><div class="kpi-label editable">Team Retention</div><span class="kpi-expand-icon">+</span></div><div class="kpi-value"><span class="accent"><span class="counter" data-target="100" data-decimals="0">100</span>%</span></div><div class="kpi-bar-track"><div class="kpi-bar-fill" data-width="100" style="width: 100%;"></div></div><div class="kpi-delta editable">Zero attrition</div><div class="kpi-expand"><span>+</span> Details</div><div class="kpi-detail"><div class="kpi-detail-inner editable"><ul><li><strong>1 team built from scratch</strong> at Actiyon - 3 CSMs + 1 CS Ops</li><li><strong>Zero attrition at MyTraffic</strong> through mentoring, career paths &amp; progressive autonomy</li></ul></div></div></div>
       </div>
     </section>
 
@@ -421,7 +413,7 @@ section{scroll-margin-top:72px}
       <div class="achievements-section">
         <div class="achievements-grid">
           <div class="achievement-card reveal visible" onclick="toggleAchievement(this)" style="transition-delay: 0s;"><div class="achievement-number">01</div><div class="achievement-headline editable">Voice of Customer driving product roadmap</div><div class="achievement-teaser editable">Bridge between CS and Product - influencing feature priorities from real client data.</div><div class="achievement-expand"><span class="achievement-expand-icon">+</span> Details</div><div class="achievement-detail"><div class="achievement-detail-inner editable"><ul><li><strong>Product roadmap influence</strong> at Actiyon &amp; MyTraffic - structured client feedback into actionable feature requests</li><li><strong>Led the SaaS to GenAI pivot</strong> from a CS perspective - translating client needs into product direction</li><li><strong>Cross-functional alignment</strong> with Sales, Product &amp; Support to maximize value delivery</li></ul></div></div></div>
-          <div class="achievement-card reveal visible" onclick="toggleAchievement(this)" style="transition-delay: 0s;"><div class="achievement-number">02</div><div class="achievement-headline editable">SaaS to GenAI Pivot</div><div class="achievement-teaser editable">Piloted MyTraffic's client migration from traditional SaaS to generative AI.</div><div class="achievement-expand"><span class="achievement-expand-icon">+</span> Details</div><div class="achievement-detail"><div class="achievement-detail-inner editable"><ul><li><strong>Migrated key accounts from SaaS to Gen AI</strong>, designing onboarding workflows tailored to each client's business use case, achieving 81% transition acceptance rate</li><li><strong>Client change management:</strong> training, use case discovery, adoption coaching for non-technical users</li><li><strong>CS-led transition:</strong> translating client needs into product direction during the pivot</li></ul></div></div></div>
+          <div class="achievement-card reveal visible" onclick="toggleAchievement(this)" style="transition-delay: 0s;"><div class="achievement-number">02</div><div class="achievement-headline editable">SaaS to GenAI Pivot</div><div class="achievement-teaser editable">Piloted MyTraffic's client migration from traditional SaaS to generative AI.</div><div class="achievement-expand"><span class="achievement-expand-icon">+</span> Details</div><div class="achievement-detail"><div class="achievement-detail-inner editable"><ul><li><strong>Migrated key accounts from SaaS to Gen AI</strong>, designing onboarding workflows tailored to each client's business use case, for +100 clients</li><li><strong>Client change management:</strong> training, use case discovery, adoption coaching for non-technical users</li><li><strong>CS-led transition:</strong> translating client needs into product direction during the pivot</li></ul></div></div></div>
           <div class="achievement-card reveal visible" onclick="toggleAchievement(this)" style="transition-delay: 0s;"><div class="achievement-number">03</div><div class="achievement-headline editable">Time to Value cut by 71%</div><div class="achievement-teaser editable">From 21 weeks to 6 weeks through structured, data-led onboarding.</div><div class="achievement-expand"><span class="achievement-expand-icon">+</span> Details</div><div class="achievement-detail"><div class="achievement-detail-inner editable"><ul><li><strong>21w to 6w at MyTraffic</strong> through customer research &amp; usage data analysis</li><li><strong>50+ days to 10 days at Actiyon</strong> via standardized onboarding playbooks</li><li><strong>Core approach:</strong> turning non data-driven clients into data-powered users</li></ul></div></div></div>
         </div>
       </div>
@@ -483,23 +475,23 @@ section{scroll-margin-top:72px}
 
     <div class="section-title">🥼Professional Experience</div>
 
-    <div class="exp-group"><div class="exp-group-name editable">MyTraffic</div><div class="exp-group-meta">SaaS BtoB &middot; Dec 2023 - Present &middot; 2 roles</div><div class="exp-group-desc editable">Gini by MyTraffic: an AI-powered location intelligence platform (aDMS) that combines footfall, card spend and client data to drive store network decisions for retail brands across Europe and the US.</div></div>
-
     <div class="exp-item">
       <div class="exp-role editable">Team Lead Customer Success</div>
+      <div class="exp-company editable">MyTraffic | SaaS BtoB</div>
       <div class="exp-context">April 2025 - Present | Team of 6 CSMs (Junior to Senior) | &euro;6.2M ARR</div>
       <div class="exp-results"><span class="exp-result-tag">90% ARR Renewal</span><span class="exp-result-tag">TTV 21w &rarr; 6w</span><span class="exp-result-tag">100% Team Retention</span></div>
       <ul class="exp-actions editable">
+        <li>Migrated key accounts from SaaS to Gen AI, designing onboarding workflows tailored to each client's business use case, for +100 clients</li>
         <li>Defined CS team OKRs and performance framework aligned with company revenue targets</li>
-        <li>Reduced Time To Value from 21 weeks to 6 weeks</li>
-        <li>Led transition from SaaS to generative AI, including client migration for +100 clients</li>
+        <li>Reduced Time to Value from 21 weeks to 6 weeks</li>
         <li>Mentored team members achieving 100% team retention</li>
-        <li>Managed key accounts (ARR: &euro;1.6M) delivering a 90% personal ARR renewal rate</li>
+        <li>Worked closely with product and dev teams to relay client feedback and translate business needs into actionable inputs</li>
       </ul>
     </div>
 
     <div class="exp-item">
       <div class="exp-role editable">Senior Customer Success Manager - Key Accounts</div>
+      <div class="exp-company editable">MyTraffic | SaaS BtoB</div>
       <div class="exp-context">Dec 2023 - March 2025 | 65 strategic key accounts</div>
       <div class="exp-results"><span class="exp-result-tag">94% ARR Renewal</span><span class="exp-result-tag">NPS 25 &rarr; 69</span><span class="exp-result-tag">CSAT 84%</span><span class="exp-result-tag">+12% Upsell</span></div>
       <ul class="exp-actions editable">
@@ -510,17 +502,16 @@ section{scroll-margin-top:72px}
       </ul>
     </div>
 
-    <div class="exp-group" style="margin-top:12px"><div class="exp-group-name editable">Actiyon Testing</div><div class="exp-group-meta">SaaS BtoBtoC &middot; Nov 2021 - Dec 2023 &middot; 2 roles</div><div class="exp-group-desc editable">Actiyon: a crowdtesting SaaS platform that connects companies with thousands of testers to test websites, mobile apps and business software.</div></div>
-
     <div class="exp-item">
       <div class="exp-role editable">Team Lead CSM</div>
+      <div class="exp-company editable">Actiyon Testing | SaaS BtoBtoC</div>
       <div class="exp-context">Nov 2022 - Dec 2023 | Team of 3 Junior CSMs + 1 CS Ops | 233 accounts</div>
       <div class="exp-results"><span class="exp-result-tag">NPS +16 pts</span><span class="exp-result-tag">TTV 50d &rarr; 10d</span></div>
       <ul class="exp-actions editable">
-        <li>Managed and recruited a team of 3 CSMs and 1 CS Ops, plus a portfolio of 233 accounts</li>
+        <li>Managed and recruited team of 3 CSMs and 1 OPS a portfolio of 233 accounts</li>
         <li>Defined OKRs and aligned CS performance with revenue goals</li>
         <li>Influenced product roadmap as voice of customer</li>
-        <li>Reduced Time To Value from 50+ days to 10 days through standardized onboarding playbooks</li>
+        <li>Reduced Time to Value from 50+ days to 10 days through standardized onboarding playbooks</li>
         <li>Improved NPS by 16 points through structured customer engagement initiatives</li>
         <li>Reported CS performance to executive stakeholders</li>
       </ul>
@@ -528,6 +519,7 @@ section{scroll-margin-top:72px}
 
     <div class="exp-item">
       <div class="exp-role editable">Senior Customer Success Manager - Key Accounts</div>
+      <div class="exp-company editable">Actiyon Testing</div>
       <div class="exp-context">Nov 2021 - Nov 2022 | &euro;3.4M ARR | 109 accounts</div>
       <div class="exp-results"><span class="exp-result-tag">91% Renewal</span><span class="exp-result-tag">-21% Churn</span><span class="exp-result-tag">+18% Upsell</span><span class="exp-result-tag">+14% MAU</span></div>
       <ul class="exp-actions editable">
@@ -537,10 +529,9 @@ section{scroll-margin-top:72px}
       </ul>
     </div>
 
-    <div class="exp-group" style="margin-top:12px"><div class="exp-group-name editable">Data4 Group</div><div class="exp-group-meta">Paris &middot; Dec 2019 - Nov 2021</div><div class="exp-group-desc editable">Data4: a European data center operator that finances, designs, builds and operates its own campuses in France, Italy, Spain, Poland, Germany and Greece, hosting cloud and telecom operators, tech companies and multinationals.</div></div>
-
     <div class="exp-item">
       <div class="exp-role editable">Enterprise Customer Success Manager</div>
+      <div class="exp-company editable">Data4 Group</div>
       <div class="exp-context">Dec 2019 - Nov 2021 | Paris | &euro;4.6M ARR</div>
       <div class="exp-results"><span class="exp-result-tag">87% GRR (target 80%)</span><span class="exp-result-tag">&euro;200K Upsell</span></div>
       <ul class="exp-actions editable">
@@ -550,10 +541,9 @@ section{scroll-margin-top:72px}
       </ul>
     </div>
 
-    <div class="exp-group" style="margin-top:12px"><div class="exp-group-name editable">Sewan Groupe</div><div class="exp-group-meta">SaaS BtoBtoC, Cloud Telecom (500+ employees) &middot; 2016 - 2019</div><div class="exp-group-desc editable">Sewan: a French cloud and telecom operator for businesses, covering voice and collaboration, internet and networks, security and cloud, managed through its Sophia SaaS platform.</div></div>
-
     <div class="exp-item">
       <div class="exp-role editable">Senior Customer Experience Manager</div>
+      <div class="exp-company editable">Sewan Groupe | SaaS BtoBtoC, Cloud Telecom</div>
       <div class="exp-context">2016 - 2019 | Team of 3 CSMs | €3.4M ARR</div>
       <div class="exp-results"><span class="exp-result-tag">+19% Retention</span><span class="exp-result-tag">1,400 Daily Connections</span><span class="exp-result-tag">NPS +12 pts</span></div>
       <ul class="exp-actions editable">
@@ -567,11 +557,11 @@ section{scroll-margin-top:72px}
 
     <div class="section-title">🖊️Leadership Markers</div>
     <div class="diff-grid" style="margin-bottom:48px">
-      <div class="diff-card reveal visible" style="transition-delay: 0s;"><div class="diff-icon">🤝</div><div class="diff-text"><h4 class="editable">CS Coach&nbsp;</h4><p class="editable">Managing teams from 3 to 6 CSMs (Junior to Senior) + CS Ops. 100% team retention at MyTraffic &amp; Actiyon</p></div></div>
+      <div class="diff-card reveal visible" style="transition-delay: 0s;"><div class="diff-icon">🤝</div><div class="diff-text"><h4 class="editable">CS Coach&nbsp;</h4><p class="editable">Managing teams from 3 to 6 CSMs (Junior to Senior) + CS Ops. 100% team retention at MyTraffic</p></div></div>
       <div class="diff-card reveal visible" style="transition-delay: 0s;"><div class="diff-icon">📈</div><div class="diff-text"><h4 class="editable">Revenue Driver</h4><p class="editable">+18% upsell, 90% ARR renewal, €200K expansion - CS as a growth lever.</p></div></div>
       <div class="diff-card reveal visible" style="transition-delay: 0s;"><div class="diff-icon">🚨</div><div class="diff-text"><h4 class="editable">Churn Fighter</h4><p class="editable">Early Warning Systems, health scoring, and recovery playbooks. Identifying at-risk accounts before they disengage, not after.</p></div></div>
       <div class="diff-card reveal visible" style="transition-delay: 0s;"><div class="diff-icon">🎯</div><div class="diff-text"><h4 class="editable"><strong>Data Storyteller</strong>&nbsp;</h4><p class="editable">Turning CS metrics into business narratives for the executive committee. Dashboards, QBRs, and value reports that speak P&amp;L.</p></div></div>
-      <div class="diff-card reveal visible" style="transition-delay: 0s;"><div class="diff-icon">🌍</div><div class="diff-text"><h4 class="editable">AI Adoption Lead</h4><p class="editable">Guided key accounts through a SaaS-to-GenAI transition. Designed onboarding workflows per use case, 81% acceptance rate.</p></div></div>
+      <div class="diff-card reveal visible" style="transition-delay: 0s;"><div class="diff-icon">🌍</div><div class="diff-text"><h4 class="editable">AI Adoption Lead</h4><p class="editable">Guided key accounts through a SaaS-to-GenAI transition. Designed onboarding workflows per use case, +100 clients migrated.</p></div></div>
       <div class="diff-card reveal visible" style="transition-delay: 0s;"><div class="diff-icon">🔗</div><div class="diff-text"><h4 class="editable">Cross-Functional</h4><p class="editable">Collaboration Sales, Product, Support - aligning teams around customer value.</p></div></div>
     </div>
 
@@ -637,7 +627,7 @@ section{scroll-margin-top:72px}
           <li>Deploy a Health Score based on weighted indicators</li>
           <li>Meet every Tier 1 account face to face, identify Key Success Factors</li>
           <li>Build the renewal board, focus on renewals under 120 days</li>
-          <li>Clarify onboarding process around one metric: Time To Value</li>
+          <li>Clarify onboarding process around one metric: Time to Value</li>
           <li>Launch NPS &amp; CSAT workflows: every feedback is an opportunity for action</li>
         </ul>
       </div>
